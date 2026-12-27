@@ -1,4 +1,9 @@
-$mein_name = (string) easy_fields_get( 'name', $block );
+<?php
+defined( 'ABSPATH' ) || exit;
+
+$mein_name = trim(
+	(string) easy_fields_get( 'name', $block )
+);
 if ( '' === $mein_name ) {
 	return;
 }

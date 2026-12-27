@@ -8,8 +8,8 @@ nichts:
    Wert direkt bei der Ausgabe escaped, passend zum Ort?
 3. Rechte: Jede Funktion, die etwas speichert, löscht oder
    private Daten zeigt. Steht current_user_can() davor?
-4. Formulare: Jede Aktion, die etwas ändert. Wird eine Nonce
-   geprüft?
+4. Formulare und AJAX: Jede Aktion im Browser, die etwas
+   ändert. Wird eine Nonce geprüft?
 
 Prüfe zusätzlich jede Abfrage über $wpdb auf prepare().
 

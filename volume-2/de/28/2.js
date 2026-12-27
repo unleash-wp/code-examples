@@ -8,18 +8,21 @@ for ( const breite of [ 390, 1440 ] ) {
 			height: 900,
 		} );
 		await page.emulateMedia( { reducedMotion: 'reduce' } );
-		await page.goto( '/' );
+		const antwort = await page.goto( '/' );
+		expect( antwort.status() ).toBe( 200 );
 		// Bilder weiter unten laden sonst erst beim Scrollen.
-		await page.evaluate( async () => {
-			const bilder = [ ...document.images ];
-			for ( const bild of bilder ) {
+		const kaputt = await page.evaluate( async () => {
+			const fehler = [];
+			for ( const bild of [ ...document.images ] ) {
 				bild.loading = 'eager';
 				bild.decoding = 'sync';
+				await bild.decode().catch(
+					() => fehler.push( bild.currentSrc )
+				);
 			}
-			await Promise.allSettled(
-				bilder.map( ( bild ) => bild.decode() )
-			);
+			return fehler;
 		} );
+		expect( kaputt ).toEqual( [] );
 		const datei = `startseite-${ breite }.png`;
 		await expect( page ).toHaveScreenshot( datei, {
 			fullPage: true,

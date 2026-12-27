@@ -5,9 +5,10 @@ und /gibt-es-nicht/.
 Prüfe je Seite:
 - Statuscode 200, bei der letzten 404
 - genau eine h1
-Merke dir vorher die Größe von wp-content/debug.log und zeig am
-Ende, was neu dazugekommen ist. Lösche und leere nichts.
+Merke dir vorher die Größe von ../../debug.log und zeig am Ende,
+was neu dazugekommen ist. Lösche und leere nichts.
 
 Gib bei Fehlern Pfad, erwarteten und gefundenen Wert aus. Ende
-mit 1, wenn etwas nicht stimmt. Zeig mir danach, dass das Skript
-auch scheitert, indem du einen falschen Pfad einträgst.
+mit 1, wenn etwas nicht stimmt. Zeig mir danach mit einem
+falschen Pfad, dass das Skript auch scheitert, und trag den
+richtigen wieder ein.

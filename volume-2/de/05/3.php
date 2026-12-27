@@ -26,7 +26,13 @@ add_filter(
 			'core/edit-post' === $kontext->name
 			&& 'page' === ( $kontext->post->post_type ?? '' )
 		) {
-			return meinprojekt_erlaubte_bloecke();
+			$liste = meinprojekt_erlaubte_bloecke();
+			if ( is_array( $erlaubt ) ) {
+				return array_values(
+					array_intersect( $liste, $erlaubt )
+				);
+			}
+			return false === $erlaubt ? false : $liste;
 		}
 		return $erlaubt;
 	},

@@ -1,9 +1,9 @@
 Ich möchte auf Seiten nur noch bestimmte Blöcke erlauben. Ändere
 noch nichts.
 
-1. Liste alle Blöcke, die in veröffentlichten Seiten, in Patterns
-   und in Templates vorkommen, auch verschachtelte. Zähle, wie
-   oft.
+1. Liste alle Blöcke, die in Seiten, auch in Entwürfen und
+   privaten, in Patterns und in Templates vorkommen, auch
+   verschachtelte. Zähle, wie oft.
 2. Liste alle eigenen Blöcke des Themes und wofür sie da sind.
 3. Schlage eine Liste für Seiten vor. Begründe jeden Block von
    WordPress, den du aufnimmst, in einem Satz.

@@ -6,3 +6,4 @@ parameters:
     paths:
         - functions.php
         - inc
+        - blocks

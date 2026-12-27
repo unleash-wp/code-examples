@@ -5,7 +5,8 @@ hat. Ändere nichts und zeig mir keine Schlüssel.
    WordPress, Theme und Plugin. Welche schreiben oder löschen?
 2. Ist unter Einstellungen, Konnektoren ein Anbieter
    eingerichtet? Nenne nur den Namen und ob der Schlüssel in der
-   Datenbank oder in der wp-config.php liegt.
+   Datenbank, in der wp-config.php oder in einer
+   Umgebungsvariable liegt.
 3. Welche Plugins stellen Anfragen an ein KI-Modell?
 4. Sind der MCP Adapter oder ein anderes MCP-Plugin aktiv?
 

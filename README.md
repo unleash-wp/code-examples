@@ -1,8 +1,15 @@
-# UnleashWP Code Examples, Vol. 1
+# UnleashWP Code Examples
 
-Every code example from the book **UnleashWP Vol. 1**, ready to test, adapt and extend. The book is for developers, agencies and teams who want to run WordPress in a modern, professional way. More about it at [unleash-wp.com](https://www.unleash-wp.com).
+The examples from the books in the series **UnleashWP Learn**, ready to test, adapt and extend. The book is for developers, agencies and teams who want to run WordPress in a modern, professional way. More about it at [unleash-wp.com](https://www.unleash-wp.com).
 
-## Finding an example
+## The books
+
+| Book | Folder |
+| --- | --- |
+| Vol. 1 | [volume-1](volume-1) |
+| Band 2, "Themes für WordPress professionell mit KI bauen" (German) | [volume-2/de](volume-2/de), with an overview by chapter |
+
+## Finding an example in Vol. 1
 
 The book numbers each example as chapter and position. The files follow the same numbers:
 
@@ -12,11 +19,15 @@ volume-1/<chapter>/<position>.<ext>
 
 Example 3-2 in the book (chapter 3, second example) is `volume-1/03/2.*`. Chapter 1 is the exception: its two files are named `config.yaml` and `setup.sh`.
 
-The examples cover Docker, DDEV, WP-CLI, Node.js with npm, and Composer, plus the PHP, YAML, JSON and XML configuration that goes with them.
+## Finding an example in Vol. 2
+
+Every box you can copy has a number in the book. Example 6.2 is `volume-2/de/06/2.*`. The files hold exactly the text from the book, without a licence header, so that prompts, skills and settings work right after copying.
 
 ## Requirements
 
-Depending on the chapter: Docker, DDEV, WP-CLI, Node.js with npm, and Composer, plus the permissions the example needs (file system, execution, database).
+The examples of Vol. 1 cover Docker, DDEV, WP-CLI, Node.js with npm, and Composer, plus the PHP, YAML, JSON and XML configuration that goes with them.
+
+Depending on the chapter you need Docker, DDEV, WP-CLI, Node.js with npm, and Composer, plus the permissions the example needs (file system, execution, database).
 
 ## Using the examples
 
@@ -26,7 +37,7 @@ Depending on the chapter: Docker, DDEV, WP-CLI, Node.js with npm, and Composer, 
 
 ## Found a bug?
 
-Open an issue with the bug form, or better, fix it and open a pull request. Keep to the style of the existing examples: clean, minimal, practical, with the licence header at the top of each file. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
+Open an issue with the bug form, or better, fix it and open a pull request. Keep to the style of the existing examples: clean, minimal, practical, in Vol. 1 with the licence header at the top of each file. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 There is no individual support for fitting the examples into your own project.
 

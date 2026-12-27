@@ -9,5 +9,5 @@ update.md:
 4. Was muss in AGENTS.md und den Skills mitgeändert werden?
 5. Welche Seiten sehe ich mir nach dem Update an?
 
-Ändere nichts. Bei einem Ja zu Punkt 2 schreibst du STOPP in die
-erste Zeile.
+Ändere sonst nichts. Bei einem Ja zu Punkt 2 schreibst du STOPP
+in die erste Zeile.

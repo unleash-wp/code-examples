@@ -1,7 +1,9 @@
 Ergänze eine Prüfung am Filter rest_pre_insert_page. Vergleiche
 die gespeicherte Seite mit der neuen Fassung, auch bei
 verschachtelten Blöcken. Fehlt ein Block, der gegen Löschen
-gesperrt ist, speichere nichts und antworte mit Status 400 und
-dem Namen des Blocks. Wer edit_theme_options hat, darf löschen.
+gesperrt ist, oder fehlt nur seine Sperre, speichere nichts und
+antworte mit Status 400 und dem Namen des Blocks. Wer
+edit_theme_options hat, darf beides.
 
-Zeig mir danach einen Aufruf als Redakteur, der abgelehnt wird.
+Zeig mir danach zwei Aufrufe als Redakteur, die abgelehnt
+werden: einen ohne den Block und einen ohne die Sperre.

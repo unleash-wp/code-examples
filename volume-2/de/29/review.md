@@ -21,7 +21,7 @@ Punkte mit einem **S** sind Sperren. Ist einer davon offen, geht die Änderung n
 - [ ] Jeder Text, jedes Bild und jeder Link lässt sich im Editor ändern.
 - [ ] Ein leerer Block gibt nichts aus, auch keinen leeren Rahmen.
 - [ ] Der Block hält die Belastungsprobe aus: doppelt so langer Text, ein sehr langes Wort, kein Bild, nur ein Eintrag, doppelt so viele Einträge, Schriftgröße 200 Prozent.
-- [ ] Jedes Feld lässt sich über die Oberfläche füllen, speichern, neu laden, leeren, speichern und neu laden.
+- [ ] Jedes Feld lässt sich über die Oberfläche füllen, speichern und neu laden. Ein freiwilliges lässt sich wieder leeren, ein leeres Pflichtfeld wird abgelehnt.
 - [ ] Die Seite hat genau eine `h1`, und die Überschriften folgen der Reihenfolge.
 - [ ] `wp-content/debug.log` hat nach dem Aufruf keine neue Zeile.
 
@@ -31,7 +31,7 @@ Punkte mit einem **S** sind Sperren. Ist einer davon offen, geht die Änderung n
 - [ ] Es gibt keinen neuen Block, wenn ein vorhandener gereicht hätte.
 - [ ] Die Seite stimmt bei 390, 768 und 1440 Pixeln Breite und auf einem großen Bildschirm.
 - [ ] Auch kombinierte Zustände sind lesbar: geöffnet oder ausgewählt, dazu Maus, Tastaturfokus und beides zugleich.
-- [ ] Hat das Theme einen dunklen Modus, stimmt die Seite in beiden.
+- [ ] Hat das Theme einen dunklen Modus, stimmt die Seite in der hellen und in der dunklen Ansicht.
 
 ## Barrierefreiheit
 

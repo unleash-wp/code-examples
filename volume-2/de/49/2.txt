@@ -1,4 +1,5 @@
 Lies die Sitemap der lokalen Website und öffne jede Seite daraus.
+Fehlt sie, nimm alle veröffentlichten Inhalte aus "wp post list".
 
 Mach eine Tabelle: Adresse, Titel, Beschreibung, h1, Zahl der
 Links auf diese Seite von anderen Seiten.

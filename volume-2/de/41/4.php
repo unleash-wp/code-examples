@@ -1,3 +1,6 @@
+if ( ! function_exists( 'easy_fields_register_options_page' ) ) {
+	return;
+}
 easy_fields_register_options_page(
 	array(
 		'menu_slug'  => 'mein-kunde-angaben',

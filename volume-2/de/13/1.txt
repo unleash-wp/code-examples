@@ -8,7 +8,8 @@ Gliederung:
 4. Fallen: Was sieht richtig aus und macht trotzdem etwas kaputt
 5. Fertig, wenn: höchstens sechs prüfbare Punkte
 
-Führe jeden Befehl einmal aus, bevor du ihn aufschreibst.
+Probiere Befehle, die nur lesen oder prüfen, einmal aus. Alle
+anderen führst du nicht aus und markierst sie mit [UNGETESTET].
 Prüfe bei jeder Datei, ob es sie gibt.
 Lass weg, was man beim Öffnen des Ordners sofort sieht.
 Bleib unter 150 Zeilen. Markiere mit [FRAGE], was nur ich weiß.

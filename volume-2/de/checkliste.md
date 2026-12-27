@@ -74,7 +74,7 @@ Die wichtigsten Punkte aus dem Buch, in der Reihenfolge der Arbeit. Die Zahl nen
 ## Livegang
 
 - [ ] Auf der Kopie gehen keine E-Mails an Kunden hinaus. (47)
-- [ ] Jede alte Adresse antwortet mit 200 oder leitet einmal weiter. (46)
+- [ ] Jede alte Adresse führt mit höchstens einer Weiterleitung zum richtigen Inhalt oder fehlt mit Absicht. (46)
 - [ ] Direkt vor dem Livegang habe ich ein Backup der Live-Seite gemacht. (47)
 - [ ] Nach dem Livegang habe ich Formular, Menü und Anmeldung selbst ausprobiert. (47)
 

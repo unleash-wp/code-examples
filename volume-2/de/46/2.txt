@@ -1,4 +1,5 @@
-Lies seiten.csv und den Inhalt jeder Seite. Ändere nichts.
+Lies seiten.csv und den Inhalt jeder Seite. Ändere nichts an der
+Website.
 
 Schreibe bestand.md mit einer Tabelle. Pro Seite:
 - Adresse und Titel

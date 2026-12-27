@@ -5,18 +5,24 @@
 
 add_filter(
 	'upload_mimes',
-	static function (): array {
-		return array(
-			'jpg|jpeg' => 'image/jpeg',
-			'png'      => 'image/png',
-			'webp'     => 'image/webp',
-			'pdf'      => 'application/pdf',
+	static function ( array $typen ): array {
+		return array_intersect(
+			$typen,
+			array(
+				'image/jpeg',
+				'image/png',
+				'image/webp',
+				'application/pdf',
+			)
 		);
 	},
 	20
 );
 
 $groesse_pruefen = static function ( array $file ): array {
+	if ( ! empty( $file['error'] ) ) {
+		return $file;
+	}
 	$bytes = filesize( $file['tmp_name'] );
 	if ( false === $bytes ) {
 		$file['error'] = 'Die Größe ist nicht messbar.';
