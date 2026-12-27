@@ -1,0 +1,6 @@
+Wenn ein Abschnitt sich abheben soll, nenne mir den Abschnitt und
+einen vorhandenen Stil: section-light, section-soft,
+section-brand oder section-accent. Ich stelle ihn im Editor ein.
+Höchstens ein Abschnitt pro Seite bekommt section-accent.
+Schreibe nie eigene Farben in eine Seite. Passt kein Stil, sag
+mir, was fehlt.

@@ -1,0 +1,13 @@
+Lies dieses Theme und ändere nichts. Schreibe mir einen Entwurf
+mit drei Abschnitten:
+
+1. Regeln: Welche Farben, Schriften, Größen und Abstände legt
+   theme.json fest? Welche freien Werte sind noch möglich?
+2. Bausteine: Welche eigenen Blöcke und Patterns gibt es, und
+   wofür ist jeder gedacht? Nenne die genauen Namen.
+3. Anleitung: Welche Datei erklärt einer KI, wie hier gearbeitet
+   wird? Was fehlt darin?
+
+Trenne klar zwischen dem, was in den Dateien steht, und dem, was
+du vermutest. Stelle mir am Ende höchstens fünf Fragen zu
+Entscheidungen, die nur ich treffen kann.

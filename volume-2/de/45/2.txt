@@ -1,0 +1,6 @@
+Lies briefing.md und AGENTS.md im Theme. Lies dann von der
+Website uwp-shaderbit/get-site-plan und easy-fields/list-blocks.
+
+Schreibe plan.md: eine Tabelle mit Seite, Abschnitten und Ziel
+der Seite. Nimm nur Blöcke, die es gibt. Darunter kommt, was noch
+fehlt und welche Stelle deshalb leer bleibt. Baue noch nichts.

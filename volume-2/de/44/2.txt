@@ -1,0 +1,6 @@
+Baue nur den Baustein Leistung.jsx. Er bekommt Titel und Text
+und zeigt sie an. Farben nur aus theme.js, Bausteine nur aus
+Chakra UI. Keine Karten, keine Icons, keine Beispieltexte.
+
+Zeig mir danach ein Bildschirmfoto bei 390 und 1100 Pixeln und
+warte. Die Liste und das Laden der Daten kommen später.

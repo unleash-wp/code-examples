@@ -1,0 +1,4 @@
+Kunde A braucht [Änderung]. Such im Basis-Theme und im
+Block-Plugin nach apply_filters und do_action. Gibt es eine
+Stelle, an der das vom Child-Theme aus geht? Nenne Datei und
+Zeile. Gibt es keine, sag es mir und kopiere nichts.

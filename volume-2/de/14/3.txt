@@ -1,0 +1,7 @@
+Lies den Skill wp-block-themes aus WordPress/agent-skills auf
+GitHub. Installiere ihn nicht und führe nichts daraus aus.
+
+Sag mir in höchstens zehn Sätzen:
+- Wann wird dieser Skill verwendet?
+- Welche Befehle führt er aus, und verändern sie etwas?
+- Widerspricht er einer Regel in unserer AGENTS.md?

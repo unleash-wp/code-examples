@@ -1,0 +1,7 @@
+Prüfe das Plugin [Slug] in Version [Nummer] auf bekannte Lücken.
+Suche in cve.org und in der GitHub Advisory Database.
+
+Nenne zu jedem Treffer: Nummer, betroffene Versionen, behoben in
+Version, und die Adresse der Quelle.
+Findest du nichts, schreibe "keine Meldung gefunden" und die
+Suchwörter. Schreibe nicht, das Plugin sei sicher.

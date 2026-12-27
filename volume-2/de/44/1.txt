@@ -1,0 +1,10 @@
+Wir bauen ein Frontend mit React und Chakra UI. WordPress
+speichert nur die Inhalte. Baue noch nichts.
+
+Lies briefing.md und erstelle daten.md mit einer Tabelle:
+Inhalt, Angaben mit Typ, wer sie pflegt, Adresse in der
+REST-Schnittstelle. Schreib dazu, welche Angaben öffentlich
+sind und welche nie im Frontend erscheinen dürfen.
+
+Was heute nur im Theme steckt, zum Beispiel Menü, Formular und
+Vorschau, kommt auf eine eigene Liste mit einem Vorschlag.

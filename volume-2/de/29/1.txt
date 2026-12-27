@@ -1,0 +1,11 @@
+Prüfe die Änderungen seit dem Branch main mit der Liste in
+review.md. Ändere nichts.
+
+Gib mir zu jedem Punkt eine Zeile:
+- erfüllt: mit Datei und Zeile oder dem Befehl, der es belegt
+- nicht erfüllt: mit Datei, Zeile, Folge und kleinster Korrektur
+- nicht zutreffend: mit einem Grund
+- nicht geprüft: mit dem, was ein Mensch ansehen muss
+
+Schreibe "erfüllt" nur, wenn du es in dieser Sitzung gesehen
+hast. Lass keinen Punkt aus. Beginne mit den offenen Sperren.

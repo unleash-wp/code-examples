@@ -1,0 +1,12 @@
+Baue mit Easy Fields den Block "Ansprechpartner" in diesem Theme.
+
+Felder:
+- Foto, Alternativtext ist Pflicht
+- Name, Pflichtfeld
+- Aufgabe, zwei bis fünf Wörter
+- Telefon
+
+Schreibe einen Hilfetext in einfacher Sprache, wo er nötig ist.
+Ohne Namen gibt der Block nichts aus.
+Prüfe ihn danach mit `wp easy-fields check` und zeige mir
+die Ausgabe. Ändere keine anderen Dateien.

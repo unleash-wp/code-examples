@@ -1,0 +1,10 @@
+Ich brauche einen Block "Stellenanzeige" für die Website einer
+Tischlerei.
+
+Mach mir zuerst eine Tabelle, noch keinen Code:
+- Welche Angaben braucht ein Bewerber?
+- Welcher Feldtyp von Easy Fields passt, und warum?
+- Welche Angabe ist Pflicht, welche darf leer sein?
+- Was erscheint auf der Seite, wenn sie leer ist?
+
+Höchstens acht Felder. Lies vorher die Liste der Feldtypen.

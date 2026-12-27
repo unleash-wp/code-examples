@@ -1,0 +1,5 @@
+Verbessere die Beschriftungen und Hilfetexte an den Stellen, an
+denen du raten musstest. Ein Hilfetext hat höchstens zwei kurze
+Sätze und nennt Länge, Form oder ein Beispiel. Schreib sie so,
+dass auch der Inhaber sie versteht. Die Feldnamen im Code änderst
+du nicht.

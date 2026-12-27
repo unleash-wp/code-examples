@@ -1,0 +1,12 @@
+Prüfe diese Seiten der lokalen Website auf WCAG 2.2, Stufe A und
+AA: /, /treppen/, /kuechen/, /ueber-uns/, /kontakt/
+
+Nimm ein freies Prüfwerkzeug, das mit Playwright läuft. Schalte
+neben den WCAG-Regeln auch die Regeln für gute Praxis ein. Frag,
+bevor du etwas installierst, und nenne mir Name, Lizenz und
+Herausgeber. Prüfe jede Seite in heller und dunkler Ansicht.
+
+Nenne zu jedem Fund: Seite, Element, Regel, was es für einen
+Menschen bedeutet, und ob der Fehler im Theme oder im Inhalt
+steckt. Ändere nichts. Liste am Ende auf, was das Werkzeug nicht
+prüfen kann.

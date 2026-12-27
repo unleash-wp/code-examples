@@ -1,0 +1,12 @@
+Ich überlege, diesen MCP-Server anzuschließen: [Adresse oder
+Paket]. Schließe ihn nicht an und installiere nichts.
+
+Lies seine Dokumentation und beantworte:
+1. Wer betreibt ihn, und wohin gehen meine Daten?
+2. Welche Werkzeuge kann er ausführen? Trenne Lesen, Schreiben,
+   Löschen.
+3. Welche Rechte braucht er, und geht es mit weniger?
+4. Liest er Inhalte, die fremde Personen schreiben können?
+5. Geht die Aufgabe auch mit einem Befehl, den ich schon habe?
+Wo die Dokumentation nichts sagt, schreibst du "nicht
+dokumentiert".

@@ -1,0 +1,4 @@
+Zeig mir für jeden Hook, den du benutzt, die Stelle in WordPress
+oder im Plugin, an der er ausgelöst wird, mit Datei und Zeile.
+Findest du keine, benutze ihn nicht. Zeig mir danach die Seite
+einmal mit und einmal ohne deine Änderung.

@@ -1,0 +1,7 @@
+Im Block "quote" soll hinter dem Namen das Jahr stehen können.
+
+Lies nur AGENTS.md und den Ordner
+shaderbit-dev-blocks/blocks/quote. Ergänze ein freiwilliges Feld
+"year" und die Ausgabe dazu. Benenne kein vorhandenes Feld um.
+Fertig ist es, wenn npm run build und npm run lint ohne Fehler
+enden. Zeig mir danach nur die geänderten Zeilen.

@@ -1,0 +1,14 @@
+Ich möchte dieses Theme als Grundlage für mehrere Websites
+nehmen. Lies es und ändere nichts.
+
+Beantworte in einer Tabelle, jeweils mit Dateipfad:
+1. Was bleibt, wenn ich das Theme wechsle: Inhalte, Blöcke,
+   Felder?
+2. Welche Namen stehen in gespeicherten Seiten und dürfen sich
+   später nicht mehr ändern?
+3. Von welchen Plugins hängt es ab, und was passiert ohne sie?
+4. Was muss gebaut werden, und mit welchem Befehl?
+5. Was sagt die Lizenz über Websites für Kunden?
+
+Trenne, was du in den Dateien gesehen hast, von dem, was du
+vermutest.

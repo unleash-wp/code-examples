@@ -1,0 +1,15 @@
+Prüfe dieses WordPress-Theme und ändere dabei nichts.
+
+Beantworte drei Fragen:
+1. Bearbeiten: Welche Texte, Bilder und Links stehen fest im
+   Code, sodass der Inhaber sie im Editor nicht ändern kann?
+2. Updaten: Was geht verloren oder wird ungültig, wenn das Theme
+   oder ein Block aktualisiert wird?
+3. Absichern: Wo nimmt der Code Daten entgegen, ohne sie zu
+   prüfen? Wo fehlt eine Prüfung, ob der Benutzer das darf?
+
+Nenne zu jedem Fund die Datei und die Zeile und erkläre in einem
+Satz, was dadurch passieren kann. Wenn du etwas nicht prüfen
+konntest, schreibe "nicht geprüft" und den Grund dazu.
+Sortiere die Funde nach Risiko und warte dann auf meine
+Entscheidung.

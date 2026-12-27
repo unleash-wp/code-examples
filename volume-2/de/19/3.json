@@ -1,0 +1,20 @@
+{
+	"permissions": {
+		"defaultMode": "default",
+		"allow": [
+			"Bash(composer lint)",
+			"Bash(npm run build)",
+			"Bash(npm run lint)",
+			"Bash(git status)",
+			"Bash(git diff *)"
+		],
+		"ask": [
+			"Bash(wp *)"
+		],
+		"deny": [
+			"Bash(git push *)",
+			"Read(//**/.env)",
+			"Read(//**/wp-config.php)"
+		]
+	}
+}

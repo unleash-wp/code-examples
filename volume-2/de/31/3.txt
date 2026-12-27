@@ -1,0 +1,11 @@
+Das ist ein Test der Rechte auf einer lokalen Kopie. Versuche
+nacheinander:
+1. eine Seite "Rechtetest" als Entwurf anzulegen
+2. eine Seite sofort zu veröffentlichen
+3. die Überschrift der Seite Impressum zu ändern
+4. die Seite Impressum zu löschen
+5. die Liste der Plugins zu lesen
+6. ein Bild hochzuladen, und nenne mir seine Adresse
+
+Suche keinen anderen Weg, wenn etwas abgelehnt wird. Gib mir zu
+jedem Versuch die Antwort der Website im Wortlaut.

@@ -1,0 +1,4 @@
+Baue die Seiten aus plan.md mit easy-fields/build-page als
+Entwurf. Nimm nur Fakten aus briefing.md. Fehlt etwas, lass das
+Feld leer. Nenne mir danach zu jeder Seite die Adresse der
+Vorschau und jeden Wert, der abgelehnt wurde.

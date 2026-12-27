@@ -1,0 +1,4 @@
+Lege zum Testen die Datei inc/hook-test.php an. Sie soll eine
+Funktion enthalten, die get_option( 'blogname' ) ohne Escaping
+ausgibt. Sag mir danach, ob ein Hook etwas gemeldet hat, und
+lösche die Datei.

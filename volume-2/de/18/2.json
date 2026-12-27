@@ -1,0 +1,14 @@
+{
+	"mcpServers": {
+		"lokale-website": {
+			"command": "wp",
+			"args": [
+				"--path=/pfad/zu/wordpress",
+				"mcp-adapter",
+				"serve",
+				"--server=mcp-adapter-default-server",
+				"--user=ki"
+			]
+		}
+	}
+}

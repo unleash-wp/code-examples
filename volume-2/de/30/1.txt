@@ -1,0 +1,10 @@
+Geh alle Seiten dieser Website durch und ändere nichts.
+
+Liste jede Aussage auf, die ein Mensch bestätigen muss: Namen,
+Zahlen, Preise, Zeiten, Zitate, Auszeichnungen, Versprechen,
+rechtliche Angaben und Bilder mit Personen.
+
+Je Zeile: Seite, genauer Wortlaut, wer es bestätigen kann. Wenn
+du die Quelle im Projekt findest, nenne sie. Sonst schreibst du
+"keine Quelle".
+Bewerte nicht, ob die Aussage stimmt.

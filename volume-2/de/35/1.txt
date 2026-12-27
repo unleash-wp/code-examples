@@ -1,0 +1,12 @@
+Suche in diesem Projekt jede Stelle, an der Dateien hochgeladen
+oder angenommen werden können: Formulare, REST-Routen, Importe,
+sideload-Funktionen und Filter auf upload_mimes.
+
+Prüfe für jede Stelle:
+1. Wer darf hochladen? Nenne die Zeile mit der Rechteprüfung.
+2. Woher kommt der Dateityp: vom Server ermittelt
+   oder vom Browser übernommen?
+3. Welche Typen und welche Größe sind erlaubt?
+4. Wird SVG gereinigt, bevor die Datei gespeichert ist?
+
+Ändere nichts. Melde fehlende Angaben als "nicht gefunden".

@@ -1,0 +1,10 @@
+Hier ist ein gemeldeter Fehler: [Fund einfügen]
+
+Versuche, ihn zu widerlegen. Lies die genannte Datei, alle
+Stellen, die diese Funktion aufrufen, und die Funktionen von
+WordPress, die darin vorkommen.
+
+Antworte mit einem davon:
+- bestätigt: mit den Schritten, mit denen ich es lokal nachstelle
+- widerlegt: mit der Zeile, die den Fehler verhindert
+- offen: mit der Angabe, die dir fehlt

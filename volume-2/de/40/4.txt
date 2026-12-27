@@ -1,0 +1,6 @@
+Ändere die Akzentfarbe in der theme.json auf #2f5d50. Lass alle
+Kurznamen unverändert.
+Passe accent-4 so an, dass Text in heller und dunkler Ansicht
+mindestens 4,5 zu 1 Kontrast hat. Rechne den Kontrast mit einem
+Skript aus und zeig mir die Zahlen für jede Kombination, die im
+Theme vorkommt.

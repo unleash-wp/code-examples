@@ -1,0 +1,14 @@
+Ich brauche auf der Website [Funktion].
+
+Prüfe in dieser Reihenfolge und installiere nichts:
+1. Kann WordPress 7.2 das schon selbst? Nenne die Funktion oder
+   API und die Seite in der Dokumentation.
+2. Kann es mein Theme oder ein Plugin, das bereits aktiv ist?
+3. Reicht ein kleiner eigener Block oder eine Funktion im
+   Projekt?
+4. Erst dann: Welche Plugins kommen infrage, und auf welchen
+   APIs von WordPress bauen sie auf?
+
+Nenne zu jedem Plugin den genauen Slug auf wordpress.org.
+Schreibe dazu, ob du ihn nachgeschlagen hast oder dich nur
+erinnerst.

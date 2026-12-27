@@ -1,0 +1,11 @@
+Lege eine Style Variation "Winter" für dieses Theme an.
+
+- Lies zuerst theme.json und die vorhandenen Dateien in styles/.
+- Benutze genau dieselben Slugs wie die Palette in theme.json,
+  alle und keine zusätzlichen.
+- Ändere nur Farbwerte. Blöcke, Templates und Abstände bleiben
+  gleich.
+- Prüfe jedes Paar aus Text und Hintergrund, das im Theme
+  vorkommt, auf einen Kontrast von mindestens 4,5 zu 1, hell und
+  dunkel.
+- Zeig mir die Palette als Tabelle, bevor du die Datei schreibst.

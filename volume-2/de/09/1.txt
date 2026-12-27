@@ -1,0 +1,12 @@
+Ich brauche einen Block für ein Material, das wir verarbeiten,
+mit Bild, Name und Link.
+
+Schritt 1: Prüfe, ob es im Projekt schon einen passenden Block
+gibt.
+Schritt 2: Zeig mir die geplanten Felder als Tabelle: Name, Art,
+Beschriftung im Editor, Pflicht oder freiwillig, und was
+passiert, wenn das Feld leer ist. Warte auf mein Ja.
+Schritt 3: Baue den Block so, wie die vorhandenen Blöcke gebaut
+sind. Der Block gibt nichts aus, wenn die wichtigste Angabe
+fehlt.
+Schritt 4: Zeig mir die Ausgabe einmal gefüllt und einmal leer.

@@ -1,0 +1,3 @@
+Korrigiere die Funde 1, 2 und 5 über build-page mit replace.
+Zeig mir vorher für jede Seite, was sich ändert.
+Prüfe danach alle Seiten noch einmal wie in Schritt 3.

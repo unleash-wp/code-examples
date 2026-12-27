@@ -1,0 +1,4 @@
+Lege eine Seite "Treppen" als Entwurf an. Lies vorher den Aufbau
+der Website. Nimm nur Blöcke, die es gibt, und nur Fakten aus der
+Datei inhalte/treppen.md. Nenne mir am Ende den Link zur
+Vorschau. Veröffentliche nichts.

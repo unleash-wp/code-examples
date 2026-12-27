@@ -1,0 +1,3 @@
+Schreibe den Stand in notizen/umbau-startseite.md, höchstens 30
+Zeilen: was fertig ist, was offen ist, welche Entscheidungen
+gefallen sind und welche Dateien betroffen sind.

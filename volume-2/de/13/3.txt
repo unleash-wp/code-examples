@@ -1,0 +1,7 @@
+Schreibe ein PHP-Skript check-agents.php für den Ordner des
+Themes. Es liest AGENTS.md, sammelt alle Dateipfade in Backticks
+und meldet jeden, den es nicht gibt. Platzhalter wie <name>
+stehen für beliebige Namen. Weitere Ordner nehme ich als
+Argument dazu. Fehlt etwas, endet es mit Exit-Code 1.
+
+Teste es einmal mit einem falschen Pfad.

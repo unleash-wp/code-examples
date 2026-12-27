@@ -1,0 +1,9 @@
+Baue die Seite nach dem Plan als Entwurf.
+- Übernimm den Aufbau der Patterns und ersetze alle
+  Beispieltexte.
+- Füge keine Blöcke hinzu, die nicht im Pattern stehen.
+- Fehlt eine Angabe, lass das Feld leer und setze sie auf eine
+  Liste. Erfinde keinen Ersatz.
+- Prüfe danach, ob noch ein Beispieltext aus einem Pattern übrig
+  ist, auch in den Überschriften, und nenne mir alle offenen
+  Stellen.

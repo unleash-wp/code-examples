@@ -1,0 +1,21 @@
+Prüfe die Änderungen auf diesem Branch gegenüber main. Ändere
+nichts.
+
+Was die Änderung leisten soll:
+Besucher können über ein Formular einen Rückruf anfordern. Nur
+Redakteure dürfen die Anfragen sehen.
+
+Suche in dieser Reihenfolge:
+1. Kann jemand etwas sehen oder ändern, das er nicht darf?
+2. Geht etwas verloren oder kaputt, das vorher funktioniert hat?
+3. Tut der Code etwas anderes, als oben steht?
+
+Zu jedem Fund brauche ich:
+- Datei und Zeile
+- den genauen Weg zum Fehler: wer macht was, und was passiert
+  dann
+- wie sicher du bist, und was du dafür gelesen hast
+- die kleinste Korrektur
+
+Keine Funde zu Stil und Benennung. Wenn du nichts findest,
+schreib, was du geprüft hast.

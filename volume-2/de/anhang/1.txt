@@ -1,0 +1,9 @@
+Ich möchte auf der Website Termine zur Beratung anbieten.
+
+Frag mich aus, bevor du etwas baust: Wer trägt Termine ein, was
+sieht der Besucher, was passiert bei einer Absage, welche Daten
+speichern wir und wie lange? Stell immer nur wenige Fragen auf
+einmal und frag nach, wenn eine Antwort ungenau ist.
+
+Schreib am Ende alles in die Datei SPEC.md, auch, was wir
+bewusst weglassen und woran wir prüfen, dass es fertig ist.

@@ -1,0 +1,13 @@
+Wir üben die Wiederherstellung auf der lokalen Kopie unter
+[Adresse].
+
+1. Zeig mir mit "wp option get home" und "pwd", auf welcher
+   Website und in welchem Ordner du bist. Warte auf mein Ja.
+2. Notiere Titel der Website, Zahl der Seiten und das aktive
+   Theme.
+3. Erstelle ein Backup von Datenbank und wp-content.
+4. Ändere den Titel und lösche eine Seite, die ich dir nenne.
+5. Spiele das Backup ein und vergleiche mit den Notizen aus
+   Schritt 2.
+
+Miss, wie lange Schritt 5 dauert. Arbeite nur auf dieser Adresse.

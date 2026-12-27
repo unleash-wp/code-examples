@@ -1,0 +1,13 @@
+{
+	"require-dev": {
+		"wp-coding-standards/wpcs": "^3.4"
+	},
+	"scripts": {
+		"lint": "phpcs -q"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

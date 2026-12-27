@@ -1,0 +1,6 @@
+Baue auf der Startseite nur den ersten Abschnitt, als Entwurf.
+Nimm den Block hero und die Fakten aus briefing.md.
+
+Zeig mir danach ein Bildschirmfoto bei 390 und 1440 Pixeln und
+hör auf. Den nächsten Abschnitt beginnst du erst, wenn ich
+diesen freigegeben habe.

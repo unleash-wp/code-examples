@@ -1,0 +1,11 @@
+Wir haben gerade [Aufgabe] erledigt. Mach daraus einen Skill für
+dieses Projekt unter .claude/skills/[name]/SKILL.md.
+
+- Die Beschreibung sagt, was der Skill tut, wann er verwendet
+  wird und wofür er nicht gedacht ist.
+- Übernimm die Schritte in der Reihenfolge, die funktioniert hat.
+- Nimm jede Korrektur auf, die ich dir gegeben habe.
+- Schreibe dazu, wann du aufhören und mich fragen musst.
+- Lass weg, was schon in AGENTS.md steht.
+
+Höchstens 60 Zeilen. Zeig mir den Text, bevor du ihn speicherst.

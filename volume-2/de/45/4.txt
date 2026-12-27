@@ -1,0 +1,5 @@
+Öffne jede Seite im Browser bei 1440 und 390 Pixeln Breite. Nenne
+mir zu jeder Seite alle Überschriften mit ihrer Ebene, jeden
+englischen Text und alles, was noch vom Beispielinhalt stammt.
+Vergleiche die Texte mit briefing.md, auch die Anrede. Ändere
+nichts.

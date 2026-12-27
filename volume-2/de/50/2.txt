@@ -1,0 +1,13 @@
+Das Basis-Theme geht von Version [alt] auf [neu].
+
+Lies den Unterschied mit "git diff [alt] [neu]" und schreibe
+update.md:
+1. Was ändert sich für Besucher?
+2. Wurde ein Block, ein Feld oder ein Kurzname in theme.json
+   umbenannt oder entfernt?
+3. Welche Dateien aus abweichungen.md der Kunden sind betroffen?
+4. Was muss in AGENTS.md und den Skills mitgeändert werden?
+5. Welche Seiten sehe ich mir nach dem Update an?
+
+Ändere nichts. Bei einem Ja zu Punkt 2 schreibst du STOPP in die
+erste Zeile.

@@ -1,0 +1,9 @@
+Führe vendor/bin/phpcs --report=full aus. Bearbeite nur
+Meldungen, deren Regel mit WordPress.Security oder WordPress.DB
+beginnt.
+
+Gehe Datei für Datei vor. Erkläre mir zu jeder Meldung in einem
+Satz, ob es ein echter Fehler ist, und zeig mir die Korrektur.
+Schalte keine Regel ab und füge kein phpcs:ignore ein. Wenn du
+eine Meldung für falsch hältst, sammle sie in einer Liste mit
+deiner Begründung. Darüber entscheide ich.

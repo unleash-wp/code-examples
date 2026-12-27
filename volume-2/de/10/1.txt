@@ -1,0 +1,9 @@
+Lies nur die Felddefinitionen der Blöcke in diesem Theme.
+Sieh dir die Ausgabe und die Vorschau nicht an.
+
+Schreib für jeden Block:
+1. wofür du ihn benutzen würdest und wie oft pro Seite,
+2. für jedes Feld einen Beispielwert,
+3. wo du raten musstest.
+
+Ändere nichts.

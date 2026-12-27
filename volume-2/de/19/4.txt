@@ -1,0 +1,7 @@
+Ich möchte im Theme einen Block für Öffnungszeiten.
+
+Lies zuerst AGENTS.md und einen vorhandenen Block, der ähnlich
+ist. Mach mir dann einen Plan: Welche Dateien legst du an oder
+änderst du? Welche Felder bekommt der Block? Woran prüfen wir,
+dass er fertig ist? Stell mir Fragen zu allem, was du sonst raten
+müsstest. Bau erst, wenn ich den Plan bestätigt habe.

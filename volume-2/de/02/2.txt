@@ -1,0 +1,6 @@
+Durchsuche die geänderten Dateien und Seiteninhalte. Ändere
+nichts.
+- Liste jede Farbe und jede Größe, die nicht aus theme.json
+  kommt.
+- Liste jede Stelle, die Daten annimmt oder speichert, und nenne
+  die Prüfung, wer das darf. Fehlt sie, schreibe "fehlt".

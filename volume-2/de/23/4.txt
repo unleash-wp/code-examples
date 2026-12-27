@@ -1,0 +1,6 @@
+Benutze nur Funktionen, Hooks, Blöcke und Einstellungen, die du
+in diesem Projekt, im Code von WordPress oder in der offiziellen
+Dokumentation gefunden hast. Nenne die Fundstelle mit Datei und
+Zeile oder Adresse. Findest du keine, schreib "nicht gefunden"
+und schlage nichts Ähnliches vor. "Weiß ich nicht" ist eine
+erlaubte Antwort.

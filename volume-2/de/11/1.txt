@@ -1,0 +1,10 @@
+Plane eine Seite "Leistungen" für unsere Website. Baue noch
+nichts.
+
+1. Lies die Liste der Patterns mit Titel und Beschreibung.
+2. Schlage eine Reihenfolge vor. Nenne zu jedem Abschnitt das
+   Pattern und in einem Satz, welche Frage des Besuchers er
+   beantwortet.
+3. Liste alle Angaben, die dir fehlen: Preise, Namen, Bilder,
+   Zitate. Erfinde nichts davon.
+4. Wenn für einen Abschnitt kein Pattern passt, sag es mir.

@@ -1,0 +1,10 @@
+Bevor du etwas baust, sieh im Projekt nach und zeig mir:
+1. Welche Blöcke gibt es hier, mit genauem Namen und Feldern?
+2. Welche Farben, Schriftgrößen und Abstände stehen in
+   theme.json?
+3. Ist es ein Block-Theme? In welcher Datei liegt der Teil, den
+   du ändern willst?
+
+Benutze danach nur Namen und Werte aus dieser Liste. Fehlt dir
+etwas, erfinde keinen Ersatz. Sag mir, was fehlt, und warte auf
+meine Entscheidung.

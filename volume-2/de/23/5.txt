@@ -1,0 +1,10 @@
+Bevor du Code schreibst, geh diese Fragen der Reihe nach durch
+und hör bei der ersten auf, die passt:
+1. Muss das überhaupt gebaut werden?
+2. Gibt es das schon in diesem Theme?
+3. Kann WordPress das von sich aus, mit einem Block, einer
+   Einstellung in theme.json oder einer vorhandenen Funktion?
+4. Kann es der Browser, mit HTML oder CSS?
+Sonst schreib die kleinste Lösung, die funktioniert.
+Prüfung von Eingaben, Rechte, Escaping und Barrierefreiheit
+kürzt du nie. Sag mir, bei welcher Frage du aufgehört hast.

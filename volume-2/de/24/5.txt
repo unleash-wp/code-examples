@@ -1,0 +1,17 @@
+Prüfe die geänderten PHP-Dateien auf genau vier Dinge und ändere
+nichts:
+
+1. Eingaben: Jede Verwendung von $_POST, $_GET, $_REQUEST,
+   $_COOKIE und jeder Parameter einer REST-Route. Wird er
+   gesäubert?
+2. Ausgaben: Jedes echo und jede Rückgabe von HTML. Wird jeder
+   Wert direkt bei der Ausgabe escaped, passend zum Ort?
+3. Rechte: Jede Funktion, die etwas speichert, löscht oder
+   private Daten zeigt. Steht current_user_can() davor?
+4. Formulare: Jede Aktion, die etwas ändert. Wird eine Nonce
+   geprüft?
+
+Prüfe zusätzlich jede Abfrage über $wpdb auf prepare().
+
+Liste auch die Stellen auf, die in Ordnung sind, mit der Zeile,
+in der die Prüfung steht.

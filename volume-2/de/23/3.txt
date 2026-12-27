@@ -1,0 +1,14 @@
+Suche in diesem Projekt alle Stellen, die jemand von außen
+aufrufen kann: REST-Routen, AJAX-Aktionen, admin-post-Aktionen,
+Formulare. Ändere nichts.
+
+Erstelle eine Tabelle mit diesen Spalten:
+- Datei und Zeile
+- Wer kann die Stelle aufrufen?
+- Welche Daten gibt sie heraus oder ändert sie?
+- Welche Prüfung findet statt, und in welcher Zeile steht sie?
+- Was ist das Schlimmste, was ein Fremder damit tun kann?
+
+Wenn eine Stelle absichtlich öffentlich ist, nenne den Hinweis im
+Code, aus dem du das schließt. Ohne Hinweis schreibst du "Absicht
+unklar".

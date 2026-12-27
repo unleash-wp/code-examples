@@ -1,0 +1,11 @@
+In funde.md stehen Funde, die ich selbst nachgeprüft habe.
+Schreibe daraus einen Bericht für den Inhaber der Website.
+Er ist kein Techniker.
+
+Pro Fund: Dringlichkeit, was los ist, was passieren kann,
+wie geprüft wurde, Empfehlung. Die Stelle im Code kommt ans Ende.
+Erkläre jeden Fachbegriff in einem halben Satz oder lass ihn weg.
+
+Übertreibe nicht und beruhige nicht. Füge keinen Fund hinzu.
+Fehlt dir eine Angabe, schreibe sie auf eine Liste für mich.
+Am Ende steht der Abschnitt "Nicht geprüft".

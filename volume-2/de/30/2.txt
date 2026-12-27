@@ -1,0 +1,10 @@
+Mach Bildschirmfotos der Startseite bei 390 und 1440 Pixeln und
+sieh sie dir an. Ändere nichts.
+
+Je Abschnitt eine Zeile: Was sieht ein Besucher zuerst, was soll
+er hier verstehen oder tun, und was ginge verloren, wenn der
+Abschnitt fehlt?
+
+Liste danach auf, was sich wiederholt: gleiche Anordnung, gleiche
+Sätze, Icons ohne Bedeutung, Schmuck ohne Aufgabe. Schlage noch
+keine Lösung vor.

@@ -1,0 +1,13 @@
+Lies die Sitemap der lokalen Website und öffne jede Seite daraus.
+
+Mach eine Tabelle: Adresse, Titel, Beschreibung, h1, Zahl der
+Links auf diese Seite von anderen Seiten.
+
+Markiere:
+- Titel oder Beschreibungen, die fehlen oder doppelt sind
+- Seiten ohne eigenen Text und Seiten, auf die nichts verlinkt
+- Seiten, die in der Sitemap stehen und zugleich noindex sagen
+- eine Sprache in lang, die nicht zum Text passt
+
+Schreib für fehlende Beschreibungen einen Vorschlag nur aus dem,
+was auf der Seite steht. Ändere nichts.

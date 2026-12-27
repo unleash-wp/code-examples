@@ -1,0 +1,13 @@
+Nimm die Seite /leistungen-treppen/ aus bestand.md.
+Lies die Blöcke der neuen Website mit easy-fields/list-blocks.
+
+Schreibe eine Zuordnung als Tabelle:
+alter Absatz | neuer Block | Feld | Text
+
+Regeln:
+- Jeder Fakt der alten Seite kommt in der Tabelle vor.
+- Passt etwas in kein Feld, steht es unter "Ohne Platz".
+- Kürzt du einen Text, zeig alt und neu.
+- Formatierungen, Farben und Schriften überträgst du nicht.
+
+Baue erst nach meinem Ja: zuerst mit dry_run, dann als Entwurf.

@@ -1,0 +1,10 @@
+Prüfe unsere Seiten und Patterns und ändere noch nichts.
+
+1. Liste die Blöcke, die auf einer Seite nie fehlen dürfen, zum
+   Beispiel Pflichthinweise, Formulare und Kontaktdaten.
+2. Schlage für jeden vor: gegen Löschen und Verschieben sperren,
+   nur den Inhalt freigeben oder offen lassen.
+3. Nenne zu jeder Sperre, was der Inhaber danach nicht mehr kann.
+
+Warte auf meine Freigabe. Gib danach jedem gesperrten Block einen
+eindeutigen Namen, der in der Listenansicht des Editors steht.

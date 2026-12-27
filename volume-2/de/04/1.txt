@@ -1,0 +1,22 @@
+Prüfe, wie gut eine KI mit diesem Theme arbeiten kann. Ändere
+nichts.
+
+Beantworte jede Frage mit ja, teilweise oder nein und nenne die
+Datei, an der du das erkennst:
+1. Sind freie Farben, Schriftgrößen und Abstände abgeschaltet?
+2. Ist festgelegt, welche Blöcke auf Seiten erlaubt sind?
+3. Sind Kopf, Fuß und Seitenrahmen vor Änderungen geschützt?
+4. Kann der Inhaber jeden Text und jedes Bild in einem Feld oder
+   direkt im Editor ändern?
+5. Hat jeder eigene Block und jedes Pattern eine Beschreibung,
+   aus der hervorgeht, wofür es gedacht ist?
+6. Gibt es fertige Varianten, und benutzen sie dieselben
+   Farbnamen wie theme.json?
+7. Gibt es Patterns für die häufigsten Abschnitte und für ganze
+   Seiten?
+8. Gibt es eine Anleitung für die KI, und stimmt sie mit dem Code
+   überein?
+9. Gibt es eine Prüfung, die einen Verstoß meldet?
+
+Unterscheide bei jeder Antwort, ob die Regel nur beschrieben ist
+oder technisch durchgesetzt wird. Schlage noch keine Lösung vor.

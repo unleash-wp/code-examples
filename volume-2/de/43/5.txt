@@ -1,0 +1,6 @@
+Schreibe icons-pruefen.php für "wp eval-file". Es bekommt den
+Ordner mit den SVG-Dateien und den Namen der Sammlung.
+
+Zähle für jede Datei die Elemente im SVG und in der Ausgabe von
+wp_get_icon(). Nenne jedes Element, das in der Ausgabe fehlt.
+Ende mit 1, wenn etwas fehlt oder der Ordner leer ist.
