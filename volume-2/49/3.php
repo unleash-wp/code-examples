@@ -2,6 +2,12 @@ add_action( 'wp_head', function () {
 	if ( ! is_front_page() ) {
 		return;
 	}
+	$street   = get_option( 'myclient_street', '' );
+	$postcode = get_option( 'myclient_postal_code', '' );
+	$city     = get_option( 'myclient_city', '' );
+	if ( ! $street || ! $postcode || ! $city ) {
+		return;
+	}
 	$business = array(
 		'@context'  => 'https://schema.org',
 		'@type'     => 'LocalBusiness',
@@ -12,16 +18,13 @@ add_action( 'wp_head', function () {
 		),
 		'url'       => home_url( '/' ),
 		'telephone' => get_option( 'myclient_phone', '' ),
-	);
-	$street   = get_option( 'myclient_street', '' );
-	if ( $street ) {
-		$business['address'] = array(
+		'address'   => array(
 			'@type'           => 'PostalAddress',
 			'streetAddress'   => $street,
-			'postalCode'      => get_option( 'myclient_postal_code' ),
-			'addressLocality' => get_option( 'myclient_city' ),
-		);
-	}
+			'postalCode'      => $postcode,
+			'addressLocality' => $city,
+		),
+	);
 	wp_print_inline_script_tag(
 		wp_json_encode(
 			array_filter( $business ),

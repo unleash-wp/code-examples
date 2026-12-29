@@ -4,11 +4,13 @@ Wir üben die Wiederherstellung auf der lokalen Kopie unter
 1. Zeig mir mit "wp option get home" und "pwd", auf welcher
    Website und in welchem Ordner du bist. Ich prüfe danach
    selbst die Datenbank. Warte auf mein Ja.
-2. Lege eine Seite "Probe" an. Notiere Titel der Website, Zahl
-   der Seiten und das aktive Theme.
+2. Lege eine Seite "Probe" und die Datei wp-content/probe.txt
+   an. Notiere ID und Text der Seite, den Inhalt der Datei, den
+   Titel der Website und das aktive Theme.
 3. Erstelle ein Backup von Datenbank und wp-content.
-4. Ändere den Titel der Website und lösche die Seite "Probe".
-5. Spiele das Backup ein und vergleiche mit den Notizen aus
-   Schritt 2.
+4. Ändere den Titel und den Inhalt von probe.txt und lösche die
+   Seite "Probe".
+5. Spiele das Backup ein und vergleiche jeden Punkt mit den
+   Notizen aus Schritt 2.
 
 Miss, wie lange Schritt 5 dauert. Arbeite nur auf dieser Adresse.

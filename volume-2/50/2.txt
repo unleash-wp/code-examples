@@ -1,5 +1,9 @@
 Das Basis-Theme geht von Version [alt] auf [neu].
 
+Du bist im Repository der Basis. Die Dateien abweichungen.md der
+Kunden liegen in [Ordner]. Fehlt eine davon oder eine der beiden
+Versionen, schreibst du "nicht geprüft" und hältst an.
+
 Lies den Unterschied mit "git diff [alt] [neu]" und schreibe
 update.md:
 1. Was ändert sich für Besucher?

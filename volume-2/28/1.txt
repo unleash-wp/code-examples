@@ -1,6 +1,6 @@
 Schreibe tests/pages.sh. Das Skript bekommt die Adresse meiner
 lokalen Website und prüft diese Pfade: / /leistungen/ /kontakt/
-und /gibt-es-nicht/.
+und /gibt-es-nicht/. Sieh vorher nach, ob es die Seiten gibt.
 
 Prüfe je Seite:
 - Statuscode 200, bei der letzten 404

@@ -1,5 +1,7 @@
 Ich möchte auf Seiten nur noch bestimmte Blöcke erlauben. Ändere
-noch nichts.
+noch nichts. Prüfe zuerst, ob du die Inhalte der lokalen Website
+lesen kannst. Der Ordner des Themes allein reicht nicht. Fehlt
+dir eine Quelle, nenne sie und warte.
 
 1. Liste alle Blöcke, die in Seiten, auch in Entwürfen und
    privaten, in Patterns und in Templates vorkommen, auch

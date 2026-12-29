@@ -142,7 +142,7 @@ GNU GPL ab Version 3, wie bei Band 1, siehe [LICENSE](../LICENSE). Du darfst die
 | [15.2](15/2.md) | Skill inhalte-schreiben | Vorlage |
 | [15.3](15/3.md) | Skill seite-bauen | Vorlage |
 
-## Kapitel 16: Eigene Skills schreiben, und warum zu viele schaden
+## Kapitel 16: Wie du eigene Skills schreibst und warum zu viele schaden
 
 | Nummer | Inhalt | Art |
 | --- | --- | --- |
@@ -228,7 +228,7 @@ GNU GPL ab Version 3, wie bei Band 1, siehe [LICENSE](../LICENSE). Du darfst die
 
 | Nummer | Inhalt | Art |
 | --- | --- | --- |
-| [25.1](25/1.txt) | Code-Review der Änderungen auf einem Branch | Auftrag |
+| [25.1](25/1.txt) | Code Review der Änderungen auf einem Branch | Auftrag |
 | [25.2](25/2.txt) | Gemeldeten Fehler gegenprüfen | Auftrag |
 
 ## Kapitel 26: Hooks: Prüfungen, die nach jeder Änderung von selbst starten
@@ -332,10 +332,10 @@ GNU GPL ab Version 3, wie bei Band 1, siehe [LICENSE](../LICENSE). Du darfst die
 
 | Nummer | Inhalt | Art |
 | --- | --- | --- |
-| [37.1](37/1.sh) | Sicherung von Datenbank und Dateien | Befehl |
+| [37.1](37/1.sh) | Sicherung in einen neuen Ordner schreiben | Befehl |
 | [37.2](37/2.txt) | Wiederherstellung auf einer Kopie üben | Auftrag |
 | [37.3](37/3.sh) | Eingetragene Datenbank anzeigen | Befehl |
-| [37.4](37/4.sh) | Sicherung zurückspielen | Befehl |
+| [37.4](37/4.sh) | Sicherung zurückspielen (überschreibt das Ziel) | Befehl |
 | [37.5](37/5.txt) | Rückweg vor jeder Änderung nennen lassen | Auftrag |
 | [37.6](37/6.txt) | Notfallplan zum Ausdrucken | Auftrag |
 
@@ -345,7 +345,7 @@ GNU GPL ab Version 3, wie bei Band 1, siehe [LICENSE](../LICENSE). Du darfst die
 | --- | --- | --- |
 | [38.1](38/1.txt) | Dateien einer gehackten Website untersuchen | Auftrag |
 | [38.2](38/2.sh) | Dateien von WordPress mit dem Original vergleichen | Befehl |
-| [38.3](38/3.sh) | Dateien der Plugins mit dem Original vergleichen | Befehl |
+| [38.3](38/3.sh) | Dateien eines Plugins mit dem Original vergleichen | Befehl |
 | [38.4](38/4.sh) | Website nach einem Angriff überprüfen | Befehl |
 | [38.5](38/5.sh) | Alle Benutzer abmelden und alte Zugänge löschen | Befehl |
 
@@ -467,7 +467,7 @@ GNU GPL ab Version 3, wie bei Band 1, siehe [LICENSE](../LICENSE). Du darfst die
 | [51.2](51/2.md) | Fund in einem Prüfbericht | Vorlage |
 | [51.3](51/3.txt) | Aus geprüften Funden einen Bericht schreiben | Auftrag |
 
-## Anhang: Befehle und Tasten für die tägliche Arbeit
+## Anhang: Befehle und Tasten für Claude Code
 
 | Nummer | Inhalt | Art |
 | --- | --- | --- |

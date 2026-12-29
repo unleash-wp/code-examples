@@ -1,6 +1,6 @@
 # Checkliste für das Code Review
 
-Punkte mit einem **S** sind Sperren. Ist einer davon offen, geht die Änderung nicht live.
+Punkte mit einem **S** sind Sperren. Ist einer davon nicht erfüllt oder nicht geprüft, geht die Änderung nicht live.
 
 ## Sicherheit
 
@@ -17,7 +17,7 @@ Punkte mit einem **S** sind Sperren. Ist einer davon offen, geht die Änderung n
 
 ## Markup und Blöcke
 
-- [ ] **S** Alle Seiten mit dem geänderten Block öffnen im Editor ohne Meldung über ungültigen Inhalt.
+- [ ] **S** Alle Seiten mit dem geänderten Block lassen sich im Editor ohne Meldung über ungültigen Inhalt öffnen.
 - [ ] Jeder Text, jedes Bild und jeder Link lässt sich im Editor ändern.
 - [ ] Ein leerer Block gibt nichts aus, auch keinen leeren Rahmen.
 - [ ] Der Block hält die Belastungsprobe aus: doppelt so langer Text, ein sehr langes Wort, kein Bild, nur ein Eintrag, doppelt so viele Einträge, Schriftgröße 200 Prozent.
@@ -36,7 +36,7 @@ Punkte mit einem **S** sind Sperren. Ist einer davon offen, geht die Änderung n
 ## Barrierefreiheit
 
 - [ ] Alle Links, Menüs und Formulare lassen sich mit der Tastatur bedienen.
-- [ ] Man sieht immer, welches Element gerade den Tastaturfokus hat.
+- [ ] Beim Springen mit der Tabulatortaste sieht man immer, welches Element den Fokus hat.
 - [ ] Bilder mit Inhalt haben einen Alternativtext, reine Schmuckbilder einen leeren.
 - [ ] Text hebt sich genug vom Hintergrund ab, bei normaler Größe mindestens 4,5 zu 1.
 - [ ] Jedes Formularfeld hat eine sichtbare Beschriftung.

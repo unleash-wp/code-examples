@@ -4,9 +4,12 @@
 3. Den jetzigen Zustand sichern, auch wenn er kaputt ist.
 4. Betroffenen sagen, was passiert ist und wann sie mehr hören.
 5. Kleinster Rückweg zuerst: Datei, Revision, Datenbank, alles.
+   Vor der Datenbank: Website sperren, Ziel prüfen, neue
+   Bestellungen und Anfragen notieren.
 6. Prüfen: Startseite, Formular, Anmeldung, Fehlerprotokoll.
 7. Berichten: Was war, was gilt, was fehlt noch?
 
+Neue Daten trägt nach:     ____________
 Backup liegt unter:        ____________
 Zugang zum Hoster hat:     ____________
 Zuletzt geübt am:          ____________

@@ -6,19 +6,19 @@ Die wichtigsten Punkte aus dem Buch, in der Reihenfolge der Arbeit. Die Zahl nen
 
 - [ ] Ich habe eine Kopie der Website, in der die KI arbeiten kann. (1)
 - [ ] Ich komme an die Dateien, auch wenn die Website ausfällt. (1)
-- [ ] Es gibt ein aktuelles Backup von Datenbank, `wp-content`, `wp-config.php` und `.htaccess`. (37)
-- [ ] Ich habe es auf einer Kopie zurückgespielt und das Ergebnis verglichen. (37)
+- [ ] Es gibt ein aktuelles Backup aller vier Teile. (37)
+- [ ] Auf einer Kopie habe ich es schon zurückgespielt. (37)
 - [ ] Eine Fassung liegt an einem anderen Ort als die Website. (37)
 - [ ] Claude Code öffnet nur den Ordner, an dem ich arbeite. (19)
 - [ ] Im Hauptordner des Themes liegt genau eine gepflegte Anleitung. (13)
-- [ ] Ich weiß bei jeder wichtigen Regel, ob sie nur beschrieben ist oder technisch durchgesetzt wird. (3)
+- [ ] Neben jeder wichtigen Regel steht, ob WordPress sie erzwingt oder ob sie nur im Auftrag steht. (3)
 - [ ] Alle Farben, Schriftgrößen und Abstände stehen in `theme.json`. (7)
 
 ## Zugang und Zugangsdaten
 
 - [ ] Die KI hat einen eigenen Benutzer und benutzt nie meinen. (31)
 - [ ] Veröffentlichen, Löschen und `unfiltered_html` sind nicht dabei. (31)
-- [ ] Ich weiß, mit welchem Befehl ich den Zugang lösche, und tue es nach der Aufgabe. (31)
+- [ ] Nach der Aufgabe habe ich den Zugang entfernt und geprüft, dass die Verbindung nicht mehr geht. (31)
 - [ ] Im Projektordner liegen keine Backups, Datenbanken oder Schlüssel. (33)
 - [ ] Die Sperrliste steht in `.claude/settings.json`, und ich habe sie ausprobiert. (33)
 - [ ] Test und Live haben verschiedene Zugänge. (33)
@@ -73,9 +73,9 @@ Die wichtigsten Punkte aus dem Buch, in der Reihenfolge der Arbeit. Die Zahl nen
 
 ## Livegang
 
-- [ ] Auf der Kopie sind E-Mails gesperrt und andere Dienste auf Testzugänge gestellt. (47)
+- [ ] Auf der Kopie waren E-Mails, Aufträge und fremde Dienste schon vor dem ersten Aufruf abgeschaltet. (47)
 - [ ] Jede alte Adresse führt mit höchstens einer Weiterleitung zum richtigen Inhalt oder fehlt mit Absicht. (46)
-- [ ] Direkt vor dem Livegang habe ich ein Backup der Live-Seite gemacht. (47)
+- [ ] Direkt vor dem Livegang habe ich ein Backup gemacht. (47)
 - [ ] Nach dem Livegang ist meine Testanfrage im Postfach angekommen, Menü und Anmeldung gehen. (47)
 
 ## Danach

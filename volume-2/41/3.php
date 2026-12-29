@@ -17,13 +17,19 @@ $tel   = preg_replace( '/[^0-9+]/', '', $phone );
 		$block,
 		array( 'html' => true )
 	); ?>
-	<h3><?php echo esc_html( $contact_name ); ?></h3>
+	<p><strong><?php
+		echo esc_html( $contact_name );
+	?></strong></p>
 	<?php if ( '' !== $role ) : ?>
 		<p><?php echo esc_html( $role ); ?></p>
 	<?php endif; ?>
-	<?php if ( '' !== $phone ) : ?>
+	<?php if ( '' !== $phone && strlen( $tel ) < 5 ) : ?>
+		<p><?php echo esc_html( $phone ); ?></p>
+	<?php elseif ( '' !== $phone ) : ?>
 		<p>
-			<a href="<?php echo esc_url( 'tel:' . $tel ); ?>"><?php
+			<a href="<?php
+				echo esc_url( 'tel:' . $tel );
+			?>"><?php
 				echo esc_html( $phone );
 			?></a>
 		</p>

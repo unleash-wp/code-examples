@@ -1,5 +1,6 @@
 Prüfe die Änderungen auf diesem Branch gegenüber main. Ändere
-nichts.
+nichts. Sie stehen in ../changes.diff, dazu kommen diese neuen
+Dateien: [Liste]. Kannst du etwas nicht lesen, sag es zuerst.
 
 Was die Änderung leisten soll:
 Besucher können über ein Formular einen Rückruf anfordern. Nur

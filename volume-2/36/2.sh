@@ -1,3 +1,3 @@
 git status --short
-git log --oneline --since="1 day ago"
-git diff --stat HEAD~3 HEAD
+git log --oneline a1b2c3d..HEAD
+git diff --stat a1b2c3d HEAD

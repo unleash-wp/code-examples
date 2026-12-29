@@ -1,7 +1,7 @@
-Lies pages.csv, categories.csv und den Inhalt jeder Seite.
-Ändere nichts an der Website.
+Lies pages.csv und categories.csv in [Ordner der Listen] und den
+Inhalt jeder Seite. Ändere nichts an der Website.
 
-Schreibe bestand.md mit einer Tabelle. Pro Seite:
+Schreibe dort bestand.md mit einer Tabelle. Pro Seite:
 - Adresse und Titel
 - Worum es geht, in einem Satz
 - Fakten, die nur hier stehen: Preise, Zeiten, Namen, Zusagen

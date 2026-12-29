@@ -12,6 +12,7 @@ tar -czf "$backup_dir/wp-content.tar.gz" wp-content
 cp "$(wp config path)" "$backup_dir/"
 if [ -f .htaccess ]; then cp .htaccess "$backup_dir/"; fi
 wp core version > "$backup_dir/versions.txt"
+wp theme list >> "$backup_dir/versions.txt"
 wp plugin list >> "$backup_dir/versions.txt"
 
 # Is the export complete and the archive readable?

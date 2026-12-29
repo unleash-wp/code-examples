@@ -20,8 +20,8 @@ add_action(
 				'label'               => 'List patterns',
 				'description'         =>
 					'Lists the patterns of this theme with '
-					. 'title and description. Call it before you plan '
-					. 'a page.',
+					. 'title and description. Call it before '
+					. 'you plan a page.',
 				'category'            => 'myproject',
 				'execute_callback'    =>
 					'myproject_list_patterns',

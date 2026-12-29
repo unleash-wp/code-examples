@@ -12,4 +12,5 @@ Gruppen:
    in mu-plugins die Datei, die auf Staging E-Mails sperrt
 
 Schreibe zu jeder Zeile, wie sie auf die Live-Seite kommt und wie
-wir sie dort rückgängig machen.
+wir sie dort rückgängig machen. Was du mit dem alten Stand nicht
+vergleichen kannst, nennst du "nicht geprüft".

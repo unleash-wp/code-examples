@@ -8,6 +8,6 @@ hat. Ändere nichts und zeig mir keine Schlüssel.
    Datenbank, in der wp-config.php oder in einer
    Umgebungsvariablen liegt.
 3. Welche Plugins stellen Anfragen an ein KI-Modell?
-4. Sind der MCP Adapter oder ein anderes MCP-Plugin aktiv?
+4. Ist der MCP Adapter oder ein anderes MCP-Plugin aktiv?
 
 Schreib zu jedem Fund einen Satz, wofür er da ist.

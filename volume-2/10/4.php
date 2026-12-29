@@ -7,7 +7,7 @@
 		'type'      => 'string',
 		'label'     => 'Service name',
 		'help'      =>
-			'Two to five words, no full stop.',
+			'Two to five words, 60 characters at most.',
 		'required'  => true,
 		'maxLength' => 60,
 	),

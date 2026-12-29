@@ -9,8 +9,8 @@ kannst, nennst du. Ändere noch nichts.
    einen Wert vor.
 3. Gib jedem Wert einen Namen, der seine Rolle beschreibt, zum
    Beispiel "Text auf Akzent".
-4. Prüfe für jede Text- und Hintergrundfarbe, die zusammen
-   vorkommen, ob der Kontrast mindestens 4,5 zu 1 beträgt.
+4. Prüfe für jedes Paar aus Text und Hintergrund, das im Theme
+   vorkommt, ob der Kontrast mindestens 4,5 zu 1 beträgt.
 
 Warte auf meine Auswahl. Trage sie danach in theme.json ein,
 schalte freie Werte ab und ersetze die alten Werte in den

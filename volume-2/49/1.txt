@@ -2,8 +2,8 @@ Miss die Ladezeit dieser Seiten: /, /treppen/, /kontakt/
 
 - Fenster 390 Pixel breit, langsames Mobilnetz, gebremster
   Prozessor
-- jede Seite fünfmal mit leerem Zwischenspeicher, notiere den
-  mittleren Wert
+- jede Seite fünfmal mit leerem Zwischenspeicher, sortiere die
+  fünf Werte und notiere den dritten
 - nenne LCP, CLS, übertragene Kilobyte und welches Element beim
   LCP das größte war
 

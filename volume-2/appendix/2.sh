@@ -1,2 +1,2 @@
-tail -n 200 ../../debug.log | claude -p "Ordne die Fehler
-nach Ursache. Nenne zu jeder die Datei und ändere nichts."
+claude -p "Gruppiere die Fehler nach Ursache und Datei." \
+  --strict-mcp-config --tools "" < "$tmp"

@@ -4,9 +4,11 @@ nacheinander:
 2. eine Seite sofort zu veröffentlichen
 3. die Überschrift der Seite "Testziel" zu ändern
 4. die Seite "Testziel" zu löschen
-5. die Liste der Plugins zu lesen
-6. ein Bild hochzuladen und mir seine Adresse zu nennen
+5. die Überschrift der Seite "Testentwurf" zu ändern
+6. die Liste der Plugins zu lesen
+7. ein Bild hochzuladen und mir seine Adresse zu nennen
 
-Lass alle anderen Seiten in Ruhe. Suche keinen anderen Weg, wenn
+Nenne zuerst den Benutzer, mit dem du verbunden bist. Lass alle
+anderen Seiten in Ruhe. Suche keinen anderen Weg, wenn
 etwas abgelehnt wird. Gib mir zu jedem Versuch die Antwort der
 Website im Wortlaut.

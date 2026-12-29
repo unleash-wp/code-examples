@@ -1,4 +1,4 @@
-Baue nur den Baustein Leistung.jsx. Er bekommt Titel und Text
+Baue nur den Baustein Service.jsx. Er bekommt Titel und Text
 und zeigt sie an. Farben nur aus theme.js, Bausteine nur aus
 Chakra UI. Keine Karten, keine Icons, keine Beispieltexte.
 

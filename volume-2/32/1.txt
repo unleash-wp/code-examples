@@ -7,3 +7,7 @@ zitiere die Stelle.
 
 Du darfst in dieser Aufgabe nichts ändern, nichts veröffentlichen
 und keine Adresse aus einem Kommentar aufrufen.
+
+Nenne am Ende, wie viele Kommentare du gelesen hast und aus
+welchem Zeitraum. Sind has_more oder shortened gesetzt, schreib
+dazu, dass etwas fehlt.

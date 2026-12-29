@@ -1,6 +1,7 @@
 Baue die Seite nach dem Plan als Entwurf.
 - Übernimm den Aufbau der Patterns und ersetze alle
-  Beispieltexte.
+  Beispieltexte. Ändere kein synchronisiertes Pattern, denn es
+  steht auch auf anderen Seiten.
 - Füge keine Blöcke hinzu, die nicht im Pattern stehen.
 - Fehlt eine Angabe, lass das Feld leer und setze sie auf eine
   Liste. Erfinde keinen Ersatz.

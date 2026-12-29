@@ -1,5 +1,5 @@
-Registriere die SVG-Dateien aus assets/icons als Icon-Sammlung
-"myclient".
+Registriere staircase.svg und appointment.svg aus assets/icons
+als Icon-Sammlung "myclient".
 
 - Nutze wp_register_icon_collection() und wp_register_icon() auf
   dem Hook init.

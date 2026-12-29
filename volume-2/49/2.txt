@@ -1,7 +1,8 @@
 Lies die Sitemap der lokalen Website und öffne jede Seite daraus.
 Fehlt sie, nimm die Startseite, alle veröffentlichten Seiten und
-Beiträge aus "wp post list --post_type=page,post" und die
-Kategorien aus "wp term list category".
+Beiträge aus "wp post list --post_type=page,post
+--post_status=publish" und die Kategorien aus "wp term list
+category". Eigene Inhaltstypen kommen bei --post_type dazu.
 
 Mach eine Tabelle: Adresse, Titel, Beschreibung, h1, Zahl der
 Links auf diese Seite von anderen Seiten.

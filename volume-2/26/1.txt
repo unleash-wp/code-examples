@@ -2,9 +2,11 @@ Richte in diesem Theme eine automatische Prüfung mit PHPCS ein.
 
 1. Prüfe, ob php, composer und jq auf diesem Rechner laufen.
    Fehlt etwas, nenne mir den Befehl zum Installieren und warte.
-2. Lege composer.json, phpcs.xml.dist, .claude/hooks/phpcs.sh
-   und die Einträge in .claude/settings.json an. Halte dich an
-   die Beispiele, die ich dir gleich gebe.
+2. Sieh nach, ob es composer.json, phpcs.xml.dist,
+   .claude/hooks/phpcs.sh und .claude/settings.json schon gibt.
+   Neue Dateien legst du nach meinen Beispielen an. In
+   vorhandenen Dateien ergänzt du nur, was fehlt, und löschst
+   keinen Eintrag. Zeig mir den Unterschied, bevor du speicherst.
 3. Führe composer install und composer lint aus und zeig mir die
    Zahl der Meldungen je Regel. Repariere noch nichts.
 

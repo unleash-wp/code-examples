@@ -7,5 +7,5 @@ edit_theme_options hat, darf beides.
 
 Zeig mir danach zwei Aufrufe als Redakteur, die abgelehnt
 werden: einen ohne den Block und einen ohne die Sperre. Zeig mir
-auch drei, die weiter gehen: nur der Titel geändert, ein Text im
-gesperrten Block geändert und eine neue Seite angelegt.
+auch drei, die weiterhin gelingen: nur der Titel geändert, ein
+Text im gesperrten Block geändert und eine neue Seite angelegt.

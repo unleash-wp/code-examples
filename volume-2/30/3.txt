@@ -1,10 +1,11 @@
-Im Ordner referenzen/ liegen Bildschirmfotos von vier Websites.
-In notizen.md steht zu jeder, was mir daran gefällt. Sieh dir
-alle an und baue noch nichts.
+Im Ordner referenzen/ liegen Bildschirmfotos von Websites. In
+notizen.md steht zu jeder, was mir daran gefällt. Sieh dir alle
+an und baue noch nichts. Fehlt briefing.md, frag mich nach
+Angebot, Zielgruppe und wichtigster Handlung.
 
 1. Beschreibe je Website, wie sie ihre Wirkung erreicht: Größe
    der Schrift, Abstände, Zahl der Farben, Bilder, Reihenfolge.
-2. Was haben die vier gemeinsam?
+2. Was haben sie gemeinsam?
 3. Was davon passt zur Firma in briefing.md und was nicht?
    Begründe es mit dem Briefing.
 4. Schlage fünf Regeln vor, die sich mit den Farben, Schriften

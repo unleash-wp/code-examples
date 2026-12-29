@@ -4,7 +4,8 @@ ls-files" und "find". Öffne keine dieser Dateien und gib keinen
 Inhalt aus.
 
 Achte auf .env, wp-config.php, auth.json, .npmrc, *.pem, *.key,
-*.sql, *.zip, *.log und Ordner mit "backup" im Namen.
+*.sql, *.sql.gz, *.xml, *.zip, *.log und Ordner mit "backup" im
+Namen.
 
 Sag mir zu jeder Datei: Wo genau liegt sie? Ist sie in Git?
 Steht sie in .gitignore?
