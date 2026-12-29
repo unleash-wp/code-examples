@@ -1,0 +1,12 @@
+Schreibe ein PHP-Skript check-hooks.php. Es bekommt zwei
+Ordner: mein Theme und die lokale WordPress-Installation.
+
+- Sammle im Theme alle Namen aus add_action() und add_filter().
+- Suche in beiden Ordnern, ob do_action() oder apply_filters()
+  denselben Namen auslöst, auch in den Varianten _ref_array und
+  _deprecated.
+- Namen mit Variablen wie "render_block_{$name}" meldest du als
+  "von Hand prüfen".
+- Melde jeden Namen ohne Fundstelle und ende dann mit 1.
+
+Teste es mit einem erfundenen Filter.

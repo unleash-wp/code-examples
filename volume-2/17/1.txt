@@ -1,0 +1,13 @@
+Registriere in unserem Theme eine Ability
+"myproject/list-patterns".
+
+- Sie nennt nur die Patterns dieses Themes: Name, Titel,
+  Beschreibung.
+- Sie liest nur und verändert nichts.
+- Ausführen darf sie, wer Seiten bearbeiten darf (edit_pages).
+- Schreibe die Beschreibung so, dass eine KI weiß, wann sie die
+  Ability aufruft.
+- Mach sie über REST und MCP sichtbar.
+
+Zeig mir danach drei Tests: als Redakteur, als Abonnent und ohne
+Anmeldung.

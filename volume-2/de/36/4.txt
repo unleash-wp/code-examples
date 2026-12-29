@@ -1,7 +1,0 @@
-Schreibe ein Plugin für wp-content/mu-plugins, das jeden Aufruf
-einer Ability protokolliert: Zeit, Benutzer, Name der Ability,
-Nummer der Seite und die Namen der übergebenen Angaben.
-
-Schreibe keine Inhalte mit, nur die Namen der Angaben. Der Pfad
-der Datei kommt aus der Konstante KI_PROTOKOLL in wp-config.php.
-Fehlt sie, wird nichts protokolliert.

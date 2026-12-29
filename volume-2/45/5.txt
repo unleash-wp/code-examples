@@ -1,0 +1,4 @@
+Korrigiere nur den doppelten Titel, die falsche Anrede und die
+fehlende Zwischenüberschrift, über build-page mit replace.
+Zeig mir vorher für jede Seite, was sich ändert.
+Prüfe danach alle Seiten noch einmal wie in Schritt 3.

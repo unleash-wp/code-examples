@@ -1,0 +1,15 @@
+Wir haben auf der lokalen Website gearbeitet. Ändere jetzt nichts
+mehr.
+
+Liste alles auf, was für die Live-Seite nötig ist, in vier
+Gruppen:
+1. Dateien: aus "git status" und
+   "git diff --stat [Commit der Live-Seite] HEAD"
+2. Inhalte: neue und geänderte Seiten mit ihrer Adresse
+3. Einstellungen: Menüs, Startseite, Plugin-Einstellungen,
+   Firmendaten
+4. Reste, die nicht mitdürfen: Testseiten, Beispielinhalte und
+   in mu-plugins die Datei, die auf Staging E-Mails sperrt
+
+Schreibe zu jeder Zeile, wie sie auf die Live-Seite kommt und wie
+wir sie dort rückgängig machen.

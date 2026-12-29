@@ -1,0 +1,16 @@
+Schreibe tests/pages.sh. Das Skript bekommt die Adresse meiner
+lokalen Website und prüft diese Pfade: / /leistungen/ /kontakt/
+und /gibt-es-nicht/.
+
+Prüfe je Seite:
+- Statuscode 200, bei der letzten 404
+- genau eine h1
+Das Skript startet im Ordner des Themes. Merke dir vorher die
+Größe von ../../debug.log und zeig am Ende, was neu dazugekommen
+ist. Läuft die Website in wp-env, lies das Protokoll mit npx
+wp-env run cli aus wp-content/debug.log. Lösche und leere nichts.
+
+Gib bei Fehlern Pfad, erwarteten und gefundenen Wert aus. Ende
+mit 1, wenn etwas nicht stimmt. Zeig mir danach mit einem
+falschen Pfad, dass das Skript auch scheitert, und trag den
+richtigen wieder ein.

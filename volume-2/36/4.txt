@@ -1,0 +1,10 @@
+Schreibe ein Plugin für wp-content/mu-plugins, das jeden Aufruf
+einer Ability protokolliert: Zeit, Benutzer, Name der Ability,
+Nummer der Seite und die Namen der übergebenen Angaben.
+
+Schreibe eine Zeile beim Aufruf und eine beim Abschluss. Beide
+bekommen dieselbe Kennung, damit ich sie zuordnen kann.
+
+Schreibe keine Inhalte mit, nur die Namen der Angaben. Der Pfad
+der Datei kommt aus der Konstante MYPROJECT_AI_LOG_PATH in
+wp-config.php. Fehlt sie, wird nichts protokolliert.

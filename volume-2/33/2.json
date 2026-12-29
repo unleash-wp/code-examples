@@ -1,0 +1,32 @@
+{
+	"permissions": {
+		"defaultMode": "default",
+		"allow": [
+			"Bash(composer lint)",
+			"Bash(npm run build)",
+			"Bash(npm run lint)",
+			"Bash(git status)",
+			"Bash(git diff *)"
+		],
+		"ask": [
+			"Bash(wp *)",
+			"Bash(npx wp-env *)"
+		],
+		"deny": [
+			"Bash(git push *)",
+			"Read(//**/.env)",
+			"Read(//**/.env.local)",
+			"Read(//**/.env.production)",
+			"Read(//**/wp-config.php)",
+			"Read(//**/auth.json)",
+			"Read(//**/.npmrc)",
+			"Read(//**/*.pem)",
+			"Read(//**/*.key)",
+			"Read(//**/*.sql)",
+			"Read(//**/*.sql.gz)",
+			"Read(~/.ssh/**)",
+			"Bash(wp config *)",
+			"Bash(wp db *)"
+		]
+	}
+}

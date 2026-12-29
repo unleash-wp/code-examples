@@ -1,0 +1,5 @@
+Baue aus plan.md zuerst nur eine einzige Unterseite mit
+easy-fields/build-page: erst mit dry_run, dann als Entwurf. Nimm
+nur Fakten aus briefing.md. Fehlt etwas, lass das Feld leer.
+Nenne mir danach die Adresse der Vorschau und jeden Wert, der
+abgelehnt wurde. Die nächste Seite baust du erst nach meinem Ja.

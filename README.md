@@ -7,7 +7,7 @@ The examples from the books in the series **UnleashWP Learn**, ready to test, ad
 | Book | Folder |
 | --- | --- |
 | Vol. 1 | [volume-1](volume-1) |
-| Band 2, "Themes für WordPress professionell mit KI bauen" (German) | [volume-2/de](volume-2/de), with an overview by chapter |
+| Band 2, "Themes für WordPress professionell mit KI bauen" (German) | [volume-2](volume-2), with an overview by chapter |
 
 ## Finding an example in Vol. 1
 
@@ -21,7 +21,7 @@ Example 3-2 in the book (chapter 3, second example) is `volume-1/03/2.*`. Chapte
 
 ## Finding an example in Vol. 2
 
-Every box you can copy has a number in the book. Example 6.2 is `volume-2/de/06/2.*`. The files hold exactly the text from the book, without a licence header, so that prompts, skills and settings work right after copying.
+Every box you can copy has a number in the book. Example 6.2 is `volume-2/06/2.*`. The files hold exactly the text from the book, without a licence header, so that prompts, skills and settings work right after copying.
 
 ## Requirements
 

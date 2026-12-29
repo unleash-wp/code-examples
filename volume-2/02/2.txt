@@ -1,0 +1,7 @@
+Durchsuche die geänderten Dateien und die Inhalte der geänderten
+Seiten. Ändere nichts. Kommst du an die Seiten nicht heran,
+schreibe "Seiten nicht geprüft".
+- Liste jede Farbe und jede Größe, die nicht aus theme.json
+  kommt.
+- Liste jede Stelle, die Daten annimmt oder speichert, und nenne
+  die Prüfung, wer das darf. Fehlt sie, schreibe "fehlt".

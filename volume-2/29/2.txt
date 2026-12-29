@@ -1,0 +1,8 @@
+Schreibe bin/check.sh. Es bekommt den Pfad zu WordPress und
+startet nacheinander composer lint, vendor/bin/phpstan analyse,
+composer audit --locked und
+wp core verify-checksums --include-root.
+
+Alle Prüfungen laufen, auch wenn eine scheitert. Vor jeder steht
+ihr Name. Auch eine Zeile mit "Warning:" bei den Prüfsummen zählt
+als Fehler. Am Ende steht 0 nur, wenn alles bestanden ist.

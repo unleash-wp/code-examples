@@ -1,7 +1,0 @@
-Schreibe ein kleines Plugin für wp-content/mu-plugins, das eine
-Rolle "ki_entwurf" anlegt. Sie bekommt genau diese Rechte und
-keine weiteren: read, edit_posts, edit_pages, upload_files.
-
-Die Rolle soll nur einmal angelegt werden und nicht bei jedem
-Aufruf. Erkläre mir danach in einer Tabelle, was ein Benutzer mit
-dieser Rolle kann und was nicht. Lege noch keinen Benutzer an.

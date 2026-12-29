@@ -1,3 +1,0 @@
-Lies die Seite noch einmal so, wie sie gespeichert ist. Liste
-jedes Pflichtfeld, das leer ist, mit dem Namen des Blocks. Fülle
-nichts aus.

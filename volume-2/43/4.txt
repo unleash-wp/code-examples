@@ -1,0 +1,10 @@
+Ergänze den Block "Ansprechpartner" um ein Feld "Icon".
+
+- Auswahlliste mit den Icons der Sammlung "myclient".
+- Gespeichert wird nur der Name, zum Beispiel
+  "myclient/appointment".
+- Das Feld darf leer bleiben. Dann erscheint kein Icon.
+- Gib das Icon mit wp_get_icon() aus.
+- Schreibe keinen SVG-Code in den Block oder in ein Pattern.
+
+Prüfe danach mit `wp easy-fields check`.

@@ -1,0 +1,9 @@
+Schreibe ein kleines Plugin für wp-content/mu-plugins, das eine
+Rolle "ai_drafter" anlegt. Sie bekommt genau diese Rechte und
+keine weiteren: read, edit_pages.
+
+Die Rolle soll nur einmal angelegt werden und nicht bei jedem
+Aufruf. Sieh vorher nach, ob es schon eine Rolle mit diesem Namen
+gibt, und nenne mir dann ihre Rechte. Erkläre mir danach in einer
+Tabelle, was ein Benutzer mit dieser Rolle kann und was nicht.
+Lege noch keinen Benutzer an.

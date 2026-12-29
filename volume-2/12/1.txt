@@ -1,0 +1,13 @@
+Prüfe auf der lokalen Kopie dieser Website, was mit KI zu tun
+hat. Ändere nichts und zeig mir keine Schlüssel.
+
+1. Welche Abilities gibt es (wp ability list)? Ordne sie nach
+   WordPress, Theme und Plugin. Welche schreiben oder löschen?
+2. Ist unter Einstellungen, Konnektoren ein Anbieter
+   eingerichtet? Nenne nur den Namen und ob der Schlüssel in der
+   Datenbank, in der wp-config.php oder in einer
+   Umgebungsvariablen liegt.
+3. Welche Plugins stellen Anfragen an ein KI-Modell?
+4. Sind der MCP Adapter oder ein anderes MCP-Plugin aktiv?
+
+Schreib zu jedem Fund einen Satz, wofür er da ist.
