@@ -9,7 +9,7 @@ if ( '' === $contact_name ) {
 }
 $role  = (string) easy_fields_get( 'role', $block );
 $phone = (string) easy_fields_get( 'phone', $block );
-$tel   = preg_replace( '/[^0-9+]/', '', $phone );
+$tel   = preg_replace( '/(?<=\d) *\(0\)|[^0-9+]/', '', $phone );
 ?>
 <div <?php echo get_block_wrapper_attributes(); ?>>
 	<?php echo easy_fields_get(
