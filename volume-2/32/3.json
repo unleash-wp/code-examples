@@ -1,8 +1,8 @@
 {
 	"permissions": {
 		"deny": [
-			"Bash", "Edit", "Write", "NotebookEdit",
-			"WebFetch", "WebSearch"
+			"Bash", "PowerShell", "Edit", "Write",
+			"NotebookEdit", "WebFetch", "WebSearch", "Artifact"
 		]
 	}
 }
